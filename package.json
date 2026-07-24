@@ -1,0 +1,24 @@
+{
+  "name": "sistema-edicion-universal",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Sistema de edición de video universal: un perfil de estilo (JSON) + una línea de tiempo (JSON) => video editado con Remotion",
+  "scripts": {
+    "studio": "remotion studio",
+    "render": "remotion render UniversalEdit out/video.mp4",
+    "render:props": "remotion render UniversalEdit out/video.mp4 --props",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@remotion/cli": "4.0.245",
+    "@remotion/transitions": "4.0.245",
+    "react": "18.3.1",
+    "react-dom": "18.3.1",
+    "remotion": "4.0.245"
+  },
+  "devDependencies": {
+    "@types/react": "18.3.12",
+    "@types/web": "0.0.166",
+    "typescript": "5.6.3"
+  }
+}

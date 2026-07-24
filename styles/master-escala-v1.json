@@ -1,0 +1,57 @@
+{
+  "name": "master-escala-v1",
+  "brand": {
+    "primaryColor": "#2ABFBF",
+    "secondaryColor": "#0D2B2B",
+    "textColor": "#FFFFFF",
+    "cardBackground": "#103535",
+    "fontFamily": "Poppins, Arial, sans-serif"
+  },
+  "captions": {
+    "position": "bottom",
+    "fontSize": 72,
+    "fontWeight": 800,
+    "uppercase": true,
+    "maxWordsPerPage": 4,
+    "highlight": {
+      "enabled": true,
+      "mode": "color",
+      "color": "#2ABFBF"
+    },
+    "enterAnimation": "pop",
+    "strokeWidth": 8,
+    "strokeColor": "#000000"
+  },
+  "pacing": {
+    "zoomPunch": {
+      "enabled": true,
+      "intensity": 1.08,
+      "durationInFrames": 12
+    },
+    "kenBurns": {
+      "enabled": true,
+      "endScale": 1.05
+    }
+  },
+  "transitions": {
+    "type": "fade",
+    "durationInFrames": 8
+  },
+  "overlays": {
+    "progressBar": {
+      "enabled": true,
+      "height": 12,
+      "position": "top"
+    },
+    "watermark": {
+      "enabled": true,
+      "text": "@masterescala",
+      "opacity": 0.6
+    }
+  },
+  "titleCards": {
+    "animation": "scale-in",
+    "fontSize": 88,
+    "borderRadius": 32
+  }
+}

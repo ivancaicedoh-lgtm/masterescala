@@ -1,0 +1,54 @@
+{
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "items": [
+    {
+      "type": "titleCard",
+      "text": "3 ERRORES QUE MATAN TU TIENDA",
+      "subtext": "Master Escala",
+      "durationSec": 2
+    },
+    {
+      "type": "clip",
+      "src": "videos/fuente.mp4",
+      "trimStartSec": 4.2,
+      "trimEndSec": 12.8,
+      "emphasisAtSec": [1.5, 5.0]
+    },
+    {
+      "type": "clip",
+      "src": "videos/fuente.mp4",
+      "trimStartSec": 20.0,
+      "trimEndSec": 31.5,
+      "emphasisAtSec": [3.2]
+    }
+  ],
+  "captions": [
+    {
+      "text": "el primer error es no medir",
+      "startMs": 2200,
+      "endMs": 4100,
+      "words": [
+        {"text": "el", "startMs": 2200, "endMs": 2400},
+        {"text": "primer", "startMs": 2400, "endMs": 2800},
+        {"text": "error", "startMs": 2800, "endMs": 3200},
+        {"text": "es", "startMs": 3200, "endMs": 3400},
+        {"text": "no", "startMs": 3400, "endMs": 3600},
+        {"text": "medir", "startMs": 3600, "endMs": 4100}
+      ]
+    },
+    {
+      "text": "tu tasa de entrega real",
+      "startMs": 4100,
+      "endMs": 6000,
+      "words": [
+        {"text": "tu", "startMs": 4100, "endMs": 4300},
+        {"text": "tasa", "startMs": 4300, "endMs": 4700},
+        {"text": "de", "startMs": 4700, "endMs": 4900},
+        {"text": "entrega", "startMs": 4900, "endMs": 5400},
+        {"text": "real", "startMs": 5400, "endMs": 6000}
+      ]
+    }
+  ]
+}
